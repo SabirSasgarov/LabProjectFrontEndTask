@@ -1,7 +1,11 @@
+*{
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
 
 header {
-   background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.7) 75%, #000 100%), url("../images/bg-masthead.jpg");
-  /* background-image: url(../images/bg-masthead.jpg); */
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.7) 75%, #000 100%), url("../images/bg-masthead.jpg");
   backface-visibility: 90vh;
   height: 100vh;
   background-size: cover;
@@ -110,16 +114,67 @@ nav {
 .photos-section2-img-div{
     background-size: cover !important;
     background-position: center !important;
-        margin: 0 !important;
+    margin: 0 !important;
     padding: 0 !important;
     box-sizing: border-box !important;
-    }
+}
     
-    .photos-section2-img-div img{
-            margin: 0 !important;
+.photos-section2-img-div img{
+    margin: 0 !important;
     padding: 0 !important;
     box-sizing: border-box !important;
-        width: 100% !important;
-        height: 100% !important;
-        object-fit: cover !important;
-    }
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+.notify-section{
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.7) 75%, #000 100%), url("../images/bg-signup.jpg") !important;
+    height: 80vh !important;
+    backface-visibility: 90vh;
+    background-size: cover !important;
+    background-position: center !important;
+    margin-top: 100px;
+    
+}
+
+.email-input-holder{
+    font-size: 13px !important;
+    padding: 18px 30px !important;
+}
+
+.button-holder, .email-input-holder{
+    letter-spacing: 3px !important;
+}
+
+
+.cards-section{
+    padding-top: 150px !important;
+    padding-bottom: 150px !important;
+}
+
+
+.cards-section .card{
+    height: 200px !important;
+    width: 400px !important;
+    border-bottom:#50817e 5px solid !important;
+}
+
+.cards-section .card i{
+    color: #50817e !important;
+    padding: 0 !important;
+}
+
+.cards-section .card h5{
+    font-size: 13px !important;
+    margin-bottom: 10px !important;
+    font-weight: 400 !important;
+    letter-spacing: 2px !important;
+}
+
+.cards-section .card p{
+    font-size: 14px !important;
+    letter-spacing: 1px !important;
+    font-weight: light !important;
+
+}
