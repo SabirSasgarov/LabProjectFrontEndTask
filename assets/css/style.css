@@ -150,7 +150,7 @@ nav {
 
 .cards-section{
     padding-top: 150px !important;
-    padding-bottom: 150px !important;
+    padding-bottom: 50px !important;
 }
 
 
@@ -177,4 +177,24 @@ nav {
     letter-spacing: 1px !important;
     font-weight: light !important;
 
+}
+
+.contact-buttons a{
+    color: rgba(255, 255, 255, 0.3) !important;
+    background-color: #212529 !important;
+}
+
+.email-address{
+    color: #50817e !important;
+    font-size: 14px;    
+}
+
+.card-header-line::after{
+    content: "";
+    display: block;
+    width: 50px;
+    text-align: center;
+    height: 4px;
+    margin: 24px;
+    background-color: #50817e;
 }
